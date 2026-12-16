@@ -120,7 +120,6 @@ vcf-private-cloud-monitoring/
     └── lab2-vcf-health-diagnostics/                    # Findings, VCF Health, coûts
 ```
 
-> Aucun mot de passe n'est publié dans ce dépôt.
 
 ## Auteur
 
