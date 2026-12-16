@@ -10,9 +10,9 @@ Projet académique (sujet n° 9) du cours **Virtual Data Center Automation (VCF 
 
 Supervision et optimisation d'un Cloud privé **VMware Cloud Foundation 9.1**, réalisées sur les environnements **VMware Hands-on Labs**.
 
-📄 **Rapport complet :** [docs/Projet9_Supervision_Cloud_prive_Arouna_BA.pdf](docs/Projet9_Supervision_Cloud_prive_Arouna_BA.pdf)
+**Rapport complet :** [docs/Projet9_Supervision_Cloud_prive_Arouna_BA.pdf](docs/Projet9_Supervision_Cloud_prive_Arouna_BA.pdf)
 
-📊 **Valeurs relevées :** [mesures/valeurs-relevees.md](mesures/valeurs-relevees.md) · **Fiche esxtop :** [mesures/commandes-esxtop.md](mesures/commandes-esxtop.md)
+**Valeurs relevées :** [mesures/valeurs-relevees.md](mesures/valeurs-relevees.md) · **Fiche esxtop :** [mesures/commandes-esxtop.md](mesures/commandes-esxtop.md)
 
 ---
 
